@@ -31,15 +31,19 @@
             "title": "Reference area"
           },
           {
-            "name": "SEX",
+            "name": "AGE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Female",
+                "15 to 19 years old",
+                "20 to 24 years old",
+                "25 to 29 years old",
+                "30 to 39 years old",
+                "40 to 49 years old",
                 ""
               ]
             },
-            "title": "Sex"
+            "title": "Age"
           },
           {
             "name": "UNIT_MEASURE",

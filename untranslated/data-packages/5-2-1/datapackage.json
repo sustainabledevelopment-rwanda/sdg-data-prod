@@ -28,11 +28,15 @@
             }
           },
           {
-            "name": "SEX",
+            "name": "AGE",
             "type": "string",
             "constraints": {
               "enum": [
-                "F",
+                "Y15T19",
+                "Y20T24",
+                "Y25T29",
+                "Y30T39",
+                "Y40T49",
                 ""
               ]
             }
